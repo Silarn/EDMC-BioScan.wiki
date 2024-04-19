@@ -18,7 +18,7 @@ Note: These zone definitions are best estimates based on data pulled from EDAstr
 | Zone | Coordinate | Minimum Distance | Maximum Distance | Tubers |
 | ----: | ---- | :---: | :---: | ---- |
 | Arcadian Stream | 8885, -20, 20535 | 200ly | 600ly | Blatteum, Violaceum |
-| Empyrean Straits | 4380, 350, 21260 | 300ly | 400ly | Violaceum (Zone), Prasinum (Region), Caeruleum (Region) |
+| Empyrean Straits | 4325, 400, 21185 | 200ly | 400ly | Violaceum (Zone), Prasinum (Region), Caeruleum (Region) |
 | Galactic Center | 44.5, 492.7, 25916 | 500ly | 1000ly | Roseum, Caeruleum |
 | Hawking's Gap A | 5788, 150, 6335 | 150ly | 600ly | Blatteum |
 | Hawking's Gap B | 9990, -40, 8335 | 200ly | 600ly | Lindigoticum |
